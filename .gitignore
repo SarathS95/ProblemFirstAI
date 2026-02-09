@@ -1,0 +1,10 @@
+# Virtual environment
+venv/
+.env
+__pycache__/
+
+# Chroma DB cache
+chroma_db/
+
+# VSCode settings
+.vscode/
